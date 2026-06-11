@@ -28,6 +28,8 @@ app.use("/api/youth", youthRouter);
 app.use("/api/mothers-union", mothersRouter);
 app.use("/api/mens-association", mensRouter);
 app.use("/api/service-book", serviceBookRouter);
+import authRouter from "./routes/auth";
+app.use("/api/auth", authRouter);
 app.use("/api/offering", offeringRouter);
 
 app.listen(PORT, () => {
